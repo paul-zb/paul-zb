@@ -1,5 +1,5 @@
 # Paul_Zb
-Salut, je m'appelle Paul et je suis étudiant ingénieur à l'IG2I – Centrale Lille.  Je suis passionné par l'informatique et plus particulièrement par le could & la cybersécurité, je m'intéresse aussi au développement web et logiciel. (Passions : Drums & Sport)
+Salut, je m'appelle Paul et je suis étudiant ingénieur à l'IG2I – Centrale Lille. Je suis passionné par l'informatique et plus particulièrement par le cloud computing. Je m'intéresse aussi beaucoup à l'électronique. (Passions : Drums & Sport)
 
 ## Projets
 

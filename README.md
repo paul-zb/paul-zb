@@ -3,7 +3,7 @@ Salut, je m'appelle Paul et je suis étudiant ingénieur à l'IG2I – Centrale 
 
 ## Projets
 
-* **[MonuQuest](https://github.com/paul-zb/MonuQuest)** — Application web développée dans le cadre du cursus d'ingénieur (LE1). Le site répertorie des monuments à travers le monde en s'appuyant sur une architecture MVC en PHP et un stockage MySQL/MariaDB.
+* **[Macropad DIY](https://github.com/paul-zb/macropad_esp32_diy)** – Stream Deck fait maison sur ESP32 avec écran tactile 2,8". Il se connecte en Bluetooth à un PC Windows comme un clavier, pour lancer des applications (YouTube, Notion, Deezer…) et contrôler la musique d'une simple pression. Programmé en C++ (Arduino) avec LovyanGFX pour l'interface graphique.
 
 * **[CreateGIF](https://github.com/paul-zb/web_app_create_gif_php)** — Application web développée dans le cadre du cursus d'ingénieur (LE2). Le site permet de générer une GIF personnalisé en choisissant certains paramètres. Ce projet s'appuie sur une architecture simple en PHP et un stockage interne en JSON.
 
@@ -11,7 +11,7 @@ Salut, je m'appelle Paul et je suis étudiant ingénieur à l'IG2I – Centrale 
 
 * HTML / CSS
 * PHP / SQL
-* C
+* C / C++
 
 # Contact
 paul.leplus@ig2i.centralelille.fr
